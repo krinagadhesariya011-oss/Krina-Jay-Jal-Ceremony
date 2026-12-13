@@ -133,7 +133,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .live{margin-top:26px;background:var(--ivory);border-radius:6px;padding:30px clamp(18px,5vw,34px);text-align:center;box-shadow:0 20px 40px -26px rgba(90,40,30,.45);outline:2px dotted var(--gold);outline-offset:-8px}
 .live h2{font:400 44px/1 "Great Vibes",cursive;margin:0 0 6px}
 .live .lead{margin:0 auto 18px;color:var(--soft);max-width:38ch}
-.screen{position:relative;aspect-ratio:16/9;max-width:440px;margin:0 auto;border-radius:14px;overflow:hidden;
+.screen{position:relative;text-decoration:none;cursor:pointer;aspect-ratio:16/9;max-width:440px;margin:0 auto;border-radius:14px;overflow:hidden;
   background:radial-gradient(120% 90% at 50% 0,#d9a99e 0,#b98074 55%,#8f5148 100%);display:grid;place-items:center;color:#fff7ef;
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),0 14px 30px -14px rgba(110,50,40,.6)}
 .screen::before{content:"";position:absolute;inset:10px;border:1px solid rgba(255,230,200,.45);border-radius:9px}
@@ -232,7 +232,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
     <h2 id="live-h">Join us live</h2>
     <p class="lead">For our family and friends around the world who can't be with us in person.</p>
     <a class="screen" id="liveLink" aria-label="Live stream" role="img">
-      <span class="badge"><i></i>LIVE STREAM</span>
+      <span class="badge"><i></i>LIVE VIDEO CALL</span>
       <div>
         <div class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></div>
         <p class="soon" id="liveSoon">Link coming soon</p>
@@ -346,10 +346,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   $('wa').href = 'https://wa.me/17059705155?text=' + encodeURIComponent('RSVP – Jal Ceremony of Krina & Jay (Tue, 15 Dec 2026)\nName: \nAttending (yes/no): \nNumber of people: ');
 
   // ---- live stream: paste the link between the quotes on the day ----
-  const LIVE_URL = '';
+  const LIVE_URL = 'https://call.whatsapp.com/video/6Lwp9krlVAMehKPCslebbd';
   if (LIVE_URL) {
-    const a = $('liveLink'); a.href = LIVE_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('role'); a.setAttribute('aria-label', 'Watch the ceremony live');
-    $('liveSoon').textContent = 'Watch live'; $('liveWhen').textContent = 'Tap to join the live stream';
+    const a = $('liveLink'); a.href = LIVE_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('role'); a.setAttribute('aria-label', 'Join the ceremony live on a WhatsApp video call');
+    $('liveSoon').textContent = 'Join live on WhatsApp'; $('liveWhen').textContent = 'Tap to join the video call · opens WhatsApp';
   }
 
   // countdown to 15 Dec 2026
