@@ -346,10 +346,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   $('wa').href = 'https://wa.me/17059705155?text=' + encodeURIComponent('RSVP – Jal Ceremony of Krina & Jay (Tue, 15 Dec 2026)\nName: \nAttending (yes/no): \nNumber of people: ');
 
   // ---- live stream: paste the link between the quotes on the day ----
-  const LIVE_URL = 'https://call.whatsapp.com/video/6Lwp9krlVAMehKPCslebbd';
+  const LIVE_URL = 'https://meet.google.com/qnk-zeyg-iqu';
   if (LIVE_URL) {
-    const a = $('liveLink'); a.href = LIVE_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('role'); a.setAttribute('aria-label', 'Join the ceremony live on a WhatsApp video call');
-    $('liveSoon').textContent = 'Join live on WhatsApp'; $('liveWhen').textContent = 'Tap to join the video call · opens WhatsApp';
+    const a = $('liveLink'); a.href = LIVE_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('role'); a.setAttribute('aria-label', 'Join the ceremony live on Google Meet');
+    $('liveSoon').textContent = 'Join live on Google Meet'; $('liveWhen').textContent = 'Tap to join · works in any browser or the Meet app';
   }
 
   // countdown to 15 Dec 2026
