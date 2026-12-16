@@ -232,11 +232,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
     <h2 id="live-h">Join us live</h2>
     <p class="lead">For our family and friends around the world who can't be with us in person.</p>
     <a class="screen" id="liveLink" aria-label="Live stream" role="img">
-      <span class="badge"><i></i>LIVE VIDEO CALL</span>
+      <span class="badge"><i></i>CEREMONY COMPLETE</span>
       <div>
         <div class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></div>
-        <p class="soon" id="liveSoon">Link coming soon</p>
-        <p class="when" id="liveWhen">The live link will be shared here on the day of the ceremony.</p>
+        <p class="soon" id="liveSoon">The live call has ended</p>
+        <p class="when" id="liveWhen">Thank you for joining us from around the world!</p>
       </div>
     </a>
     <dl class="zones">
@@ -346,7 +346,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   $('wa').href = 'https://wa.me/17059705155?text=' + encodeURIComponent('RSVP – Jal Ceremony of Krina & Jay (Tue, 15 Dec 2026)\nName: \nAttending (yes/no): \nNumber of people: ');
 
   // ---- live stream: paste the link between the quotes on the day ----
-  const LIVE_URL = 'https://meet.google.com/qnk-zeyg-iqu';
+  const LIVE_URL = '';
   if (LIVE_URL) {
     const a = $('liveLink'); a.href = LIVE_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('role'); a.setAttribute('aria-label', 'Join the ceremony live on Google Meet');
     $('liveSoon').textContent = 'Join live on Google Meet'; $('liveWhen').textContent = 'Tap to join · works in any browser or the Meet app';
